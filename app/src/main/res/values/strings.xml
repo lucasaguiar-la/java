@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flashcards</string>
+    
+    <!-- Main Screen -->
+    <string name="no_flashcards_yet">No flashcards yet</string>
+    <string name="create_first_flashcard">Create your first flashcard to start learning</string>
+    <string name="flashcards_count">%d cards</string>
+    
+    <!-- Actions -->
+    <string name="add_flashcard">Add flashcard</string>
+    <string name="delete_flashcard">Delete flashcard</string>
+    <string name="delete_all">Delete all</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="confirm">Confirm</string>
+    
+    <!-- Input Dialog -->
+    <string name="new_flashcard">New Flashcard</string>
+    <string name="type_word_or_phrase">Type a word or phrase...</string>
+    <string name="translating">Translating...</string>
+    <string name="translation">Translation</string>
+    <string name="type_something_to_translate">Type something to translate</string>
+    
+    <!-- Overlay -->
+    <string name="overlay_permission_required">Overlay Permission Required</string>
+    <string name="overlay_permission_explanation">This app needs permission to display over other apps to show the floating button.</string>
+    <string name="overlay_permission_benefit">This allows you to quickly create flashcards while using other apps.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="not_now">Not Now</string>
+    
+    <!-- Notifications -->
+    <string name="overlay_active">Flashcards Overlay Active</string>
+    <string name="tap_floating_button">Tap the floating button to create flashcards</string>
+    
+    <!-- Errors -->
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="failed_to_create_flashcard">Failed to create flashcard</string>
+    <string name="failed_to_load_flashcards">Failed to load flashcards</string>
+    <string name="translation_failed">Translation failed</string>
+    <string name="text_cannot_be_empty">Text cannot be empty</string>
+    
+    <!-- Success -->
+    <string name="flashcard_created">Flashcard created!</string>
+    
+    <!-- Confirmation Dialogs -->
+    <string name="delete_all_flashcards">Delete all flashcards?</string>
+    <string name="action_cannot_be_undone">This action cannot be undone.</string>
+    <string name="delete">Delete</string>
+    
+    <!-- Flashcard Info -->
+    <string name="tap_to_see_translation">Tap to see translation</string>
+    <string name="tap_to_see_original">Tap to see original</string>
+</resources>
